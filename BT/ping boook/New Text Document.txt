@@ -1,0 +1,6 @@
+PC0 to In,PC1,PC2,PC3,Server1
+PC1 to In,PC0,PC2,PC3,Server1
+PC2 to In,PC0,PC1,PC3,Server1
+PC3 to In,PC0,PC1,PC2,Server1
+Server1 to In,PC0,PC1,PC2,PC3
+In to PC0,PC1,PC2,PC3,Server1
